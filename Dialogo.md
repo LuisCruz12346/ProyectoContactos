@@ -52,6 +52,10 @@ Casos concurrentes
 
 
 
+Con esto pasamos de probar a mano a tener un conjunto de pruebas repetible y accesible para cualquiera. 
+
+
+
 CoDi
 
 ¿Qué necesidad resuelve?
@@ -96,6 +100,8 @@ Flujo:
 * Avisos recibe el identificador y, con él, obtiene los datos para armar el cuerpo del aviso.
 
 
+
+Así reproducimos el recorrido completo de un aviso, desde que se recibe la petición hasta que se genera, de forma controlada y segura
 
 
 
